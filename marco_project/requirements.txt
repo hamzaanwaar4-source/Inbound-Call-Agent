@@ -1,0 +1,40 @@
+# Django and REST
+Django==4.2.27
+djangorestframework==3.16.1
+djangorestframework-simplejwt==5.5.1
+django-cors-headers==4.9.0
+
+# Database
+psycopg2-binary==2.9.11
+
+# Environment
+python-dotenv==1.2.1
+python-decouple==3.8
+
+# HTTP requests
+requests==2.32.5
+
+# Security
+bcrypt==5.0.0
+
+# Google Cloud
+google-cloud-storage==3.6.0
+google-crc32c==1.7.1
+django-storages==1.14.2
+
+# OpenAI
+openai==2.8.1
+
+# LangChain (updated for v1.x compatibility)
+langchain>=1.0.0
+langchain-openai>=1.0.0
+langchain-core>=1.0.0
+langchain-community>=0.4.0
+langchain-text-splitters>=1.0.0
+
+# LangChain supporting packages
+langsmith>=0.1.17
+
+# Other dependencies
+SQLAlchemy>=1.4,<3
+PyYAML>=5.3
